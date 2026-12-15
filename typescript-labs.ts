@@ -1,9 +1,5 @@
 export {};
 
-// All seven TypeScript lab solutions.
-// Compile: tsc --noEmit --strict --target es2022 typescript-labs.ts
-// Run: npx tsx typescript-labs.ts
-
 
 // ============================================================
 // Lab 1: Tuple – Student Information
